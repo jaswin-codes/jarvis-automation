@@ -1,3 +1,5 @@
+import re
+
 # ── Command map ───────────────────────────────────────────────────────────────
 COMMAND_MAP = {
     "lock"                : "locking",
@@ -56,7 +58,7 @@ def match_command(text):
         "claude"   : "open_claude",
         "clawed"   : "open_claude",
         "calendar" : "open_calendar",
-        "volume"   : "volume_up",
+        "volume"   : "volume_down" if re.search(r"\b(down|lower|decrease|reduce)\b", text) else "volume_up",
         "screenshot": "screenshot",
     }
 
