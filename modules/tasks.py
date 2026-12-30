@@ -74,6 +74,8 @@ def open_claude(task, claude_path, work_dir):
 def route_task(text, config):
     """Route a spoken task. Returns the kind so the caller can speak a reply."""
     kind, body = parse_task(text)
+    if not body:  # just "note" or "idea": nothing to save
+        return "not_understood"
     paths = config["claude"]
     try:
         if kind == "note":
