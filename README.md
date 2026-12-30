@@ -181,7 +181,7 @@ The repository includes interactive test scripts for the major subsystems:
 - `python test_clap.py`
 - `python test_whistle.py`
 - `python test_actions.py`
-- `python test_tasks.py` and `python test_gestures.py` (no hardware needed)
+- `python test_tasks.py`, `python test_commands.py` and `python test_gestures.py` (no hardware needed)
 
 These scripts are useful for confirming your audio devices, camera, and action mappings before relying on the full assistant.
 
@@ -211,6 +211,7 @@ modules/
   actions.py            # Desktop actions triggered by commands
   camera.py             # Shared webcam thread (face + gestures)
   clap_detector.py      # Clap/snap background detector
+  commands.py           # Matches spoken text to a command
   face_check.py         # Background face presence monitor
   gesture_detector.py   # MediaPipe hand-pose triggers
   tasks.py              # Routes spoken tasks to notes, Autobuilder or Claude
