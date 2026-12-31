@@ -35,7 +35,7 @@ A clap or whistle cancels a voice command that is still being listened for. Prox
 ## Requirements
 
 - Windows
-- Python 3.10 or newer
+- Python 3.12 or newer
 - Microphone access
 - Webcam access for face monitoring
 - A working audio output device
