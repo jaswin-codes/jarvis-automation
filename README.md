@@ -48,7 +48,10 @@ A clap or whistle cancels a voice command that is still being listened for. Prox
 
 ```bash
 pip install -r requirements.txt
+pip install --no-deps Resemblyzer==0.1.4
 ```
+
+Resemblyzer is installed on its own because it asks for `webrtcvad`, which needs Microsoft C++ Build Tools. `requirements.txt` already installs `webrtcvad-wheels`, the same module ready built.
 
 4. For hand gestures, download the MediaPipe hand model (about 8 MB) to `assets/hand_landmarker.task`:
 

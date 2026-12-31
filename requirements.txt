@@ -63,7 +63,6 @@ pyttsx3==2.99
 pytweening==1.2.0
 pywin32==311
 requests==2.34.2
-Resemblyzer==0.1.4
 scikit-learn==1.9.1
 scipy==1.18.1
 six==1.17.0
