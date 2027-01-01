@@ -14,7 +14,7 @@ cycler==0.12.1
 decorator==5.3.2
 edge-tts==7.3.1
 filelock==4.7.0
-flatbuffers==25.12.19
+flatbuffers==26.12.11
 fonttools==4.69.1
 frozenlist==1.8.0
 fsspec==2026.9.0
